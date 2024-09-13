@@ -4,7 +4,7 @@
 # The command line help #
 #########################
 function display_help() {
-    echo "Extract all Devive Tree Blobs (dtb) to Device Tree Strings (dts) from a Device Tree Overlay (dto) image/partition"
+    echo "Extract all Device Tree Blobs (dtb) to Device Tree Strings (dts) from a Device Tree Overlay (dto) image/partition"
     echo
     echo "Usage: $0 [-v|-h] -d /path/to/dto_image"
     echo
