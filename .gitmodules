@@ -1,0 +1,3 @@
+[submodule "libufdt-master-utils"]
+	path = libufdt-master-utils
+	url = https://github.com/viciouspup/libufdt-master-utils.git
