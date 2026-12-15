@@ -23,4 +23,4 @@ The script will create a temporary *workdir/* directory for each step of the ext
 - [Device Tree Blob for Overlay](https://source.android.com/docs/core/architecture/dto/partitions)
 
 # Thanks
-- [viciouspup](https://github.com/viciouspup) for the python script on [libufdt-master-utils repository](https://github.com/viciouspup=libufdt-master-utils) in order to get informations about the DTBO partition.
+- [viciouspup](https://github.com/viciouspup) for the python script on [libufdt-master-utils repository](https://github.com/viciouspup/libufdt-master-utils) in order to get informations about the DTBO partition.
